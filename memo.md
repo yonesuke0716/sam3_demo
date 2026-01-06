@@ -1,0 +1,1 @@
+uv add timm numpy==1.26 tqdm ftfy==6.1.1 regex iopath typing_extensions huggingface_hub einops pycocotools opencv-python matplotlib
